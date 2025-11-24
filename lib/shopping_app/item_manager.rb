@@ -15,7 +15,7 @@ module ItemManager
   end
 
   def items_list # Outputs the stock status of Item instances owned by self in a table format with columns ["Number", "Product Name", "Amount", "Quantity"].
-    kosi = Kosi::Table.new({header: %w{Number ProductName Amount Quantity}}) # URL of "kosi" is listed in Gemfile
+    kosi = Kosi::Table.new({header: %w{商品番号 商品名 金額 数量}}) # URL of "kosi" is listed in Gemfile
     print kosi.render(
       stock.map do |stock|
         [
